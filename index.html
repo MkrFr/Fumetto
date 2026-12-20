@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zero Day al Livello Zero — Il Libro e il Fumetto di Mauro Tedesco</title>
+  <meta name="description" content="Zero Day al Livello Zero di Mauro Tedesco: un thriller sulla cybersecurity industriale tra ransomware, firmware, centrali idroelettriche e responsabilità umana." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigazione -->
+  <header class="site-header" id="header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand">
+        <span class="brand-dot"></span>
+        <span>Zero Day <span class="brand-sub">Livello Zero</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Apri menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#storia">La Storia</a>
+        <a href="#capitoli">I 10 Capitoli</a>
+        <a href="#anteprima">Tavole</a>
+        <a href="#personaggi">Personaggi</a>
+        <a href="#temi">Temi</a>
+        <a href="#acquista" class="btn btn-sm btn-primary">Resta aggiornato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" style="background-image: url('Output/pag_02.jpg');" aria-hidden="true"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="mono">VENERDÌ · 17:42</span>
+        <span class="sep">|</span>
+        <span>Romanzo &amp; Graphic Novel</span>
+      </div>
+      <h1 class="hero-title">Zero Day al <span>Livello Zero</span></h1>
+      <p class="hero-author">Un’opera di <strong>Mauro Tedesco</strong></p>
+      <p class="hero-tagline">
+        «Ci sono telefonate che arrivano di venerdì alle 17:42. Non chiedono un’oretta.<br />
+        Dietro ogni riga di codice, in fondo, al Livello Zero, c’è sempre qualcuno.»
+      </p>
+      <div class="hero-actions">
+        <a href="#storia" class="btn btn-primary">Scopri la storia</a>
+        <a href="#anteprima" class="btn btn-ghost">Sfoglia l’anteprima</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num mono">10</span>
+          <span class="stat-label">Capitoli</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num mono">50</span>
+          <span class="stat-label">Tavole a fumetti</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num mono">11 mesi</span>
+          <span class="stat-label">Di silenzio nei log</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num mono">R-40</span>
+          <span class="stat-label">La serie di relè</span>
+        </div>
+      </div>
+    </div>
+    <a href="#storia" class="scroll-hint" aria-label="Scorri verso il basso">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- La Storia / Sinossi -->
+  <section class="section" id="storia">
+    <div class="container">
+      <div class="split-grid">
+        <div class="split-text">
+          <span class="section-eyebrow mono">IL ROMANZO E IL FUMETTO</span>
+          <h2 class="section-title">Quando lo schermo diventa rosso, spegnere tutto è l’errore peggiore.</h2>
+          <p class="lead">
+            Roma, EUR. Fine di una giornata di corso. Alle <strong>17:42 di un venerdì</strong> il telefono di Marco squilla: dall’altra parte c’è Elena Vasari, CISO di <em>Ampera Energia</em>, un’azienda che produce relè di protezione per impianti idroelettrici oltre Tivoli.
+          </p>
+          <p>
+            Quindici monitor brillano della stessa identica tonalità di rosso. I file sono cifrati. Il panico dilaga. Ma sulla nota di riscatto compare una frase che gela il sangue:
+          </p>
+          <blockquote class="story-quote">
+            «Sappiamo cosa avete messo nel firmware della serie R-40.»
+          </blockquote>
+          <p>
+            Insieme al giovane e brillante Leo, Marco si lancia in una corsa contro il tempo lunga dieci giorni. Quella che sembrava una comune estorsione informatica si rivela ben presto qualcos’altro: un accesso nascosto nei log da <strong>undici mesi</strong>, un aggiornamento firmato alle <strong>03:14 di notte</strong>, una vulnerabilità catalogata come “rischio medio” e una verità che conduce dritto alle turbine della valle dell’Aniene.
+          </p>
+        </div>
+        <div class="split-card">
+          <div class="terminal-card">
+            <div class="terminal-bar">
+              <span class="t-dot red"></span>
+              <span class="t-dot amber"></span>
+              <span class="t-dot green"></span>
+              <span class="terminal-title mono">war_room_log_extract.txt</span>
+            </div>
+            <div class="terminal-body mono">
+              <p><span class="t-dim">[VEN 17:42:08]</span> <span class="t-amber">CALL IN</span> &gt; Elena Vasari (CISO Ampera)</p>
+              <p><span class="t-dim">[VEN 17:43:15]</span> <span class="t-red">ALERT</span> &gt; 15 endpoint cifrati · Linea R-40</p>
+              <p><span class="t-dim">[VEN 18:10:02]</span> <span class="t-cream">ORDINE</span> &gt; «Non spegnete niente. Si osserva.»</p>
+              <p><span class="t-dim">[LOG -11 MESI]</span> <span class="t-amber">TRACE</span> &gt; Primo accesso anomalo rilevato</p>
+              <p><span class="t-dim">[LOG 03:14:00]</span> <span class="t-red">WARN</span> &gt; Firmware R-40 · Firma valida · Secure Boot OK</p>
+              <p><span class="t-dim">[CVSS v4.0]</span> <span class="t-cream">SAFETY</span> &gt; Non è solo un punteggio. È una persona.</p>
+              <p class="t-cursor">_</p>
+            </div>
+          </div>
+          <div class="edition-note">
+            <strong>Stile grafico della graphic novel:</strong> <em>bande dessinée</em> europea realistica, china pulita e acquerello digitale. Toni caldi e ambrati negli interni d’aula e in osteria; blu freddi e rosso allarme nella <em>war room</em> e alla centrale.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- I 10 Capitoli -->
+  <section class="section section-alt" id="capitoli">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow mono">UN’INDAGINE IN 10 CAPITOLI · 50 PAGINE</span>
+        <h2 class="section-title">Il percorso della storia</h2>
+        <p class="section-subtitle">Esplora le tappe principali dell’indagine (senza spoiler sul finale).</p>
+      </div>
+
+      <div class="chapters-grid" id="chaptersGrid">
+        <!-- Popolato via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Galleria Anteprima -->
+  <section class="section" id="anteprima">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow mono">ANTEPRIMA ESCLUSIVA</span>
+        <h2 class="section-title">Le prime tavole generate</h2>
+        <p class="section-subtitle">Clicca su una tavola per ingrandirla e leggerla a schermo intero.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-card" data-index="0">
+          <div class="gallery-img-wrap">
+            <img src="Output/pag_02.jpg" alt="Tavola 2 — Corsa in auto verso Ampera Energia e differenza tra IT e OT" loading="lazy" />
+            <span class="gallery-badge mono">PAG. 02</span>
+          </div>
+          <figcaption>
+            <h3>Cap. 1 — IT contro OT</h3>
+            <p>La corsa sul raccordo al tramonto: «Nel dubbio, in OT non si spegne. Si osserva.»</p>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card" data-index="1">
+          <div class="gallery-img-wrap">
+            <img src="Output/pag_04.jpg" alt="Tavola 4 — Linea di collaudo della serie R-40 e nota di riscatto" loading="lazy" />
+            <span class="gallery-badge mono">PAG. 04</span>
+          </div>
+          <figcaption>
+            <h3>Cap. 1 — La nota sulla linea R-40</h3>
+            <p>Lo schermo rosso sui banchi di collaudo: l’attaccante conosce il firmware.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card" data-index="2">
+          <div class="gallery-img-wrap">
+            <img src="Output/pag_05.jpg" alt="Tavola 5 — Nessuno spenga niente, inizia la notte della war room" loading="lazy" />
+            <span class="gallery-badge mono">PAG. 05</span>
+          </div>
+          <figcaption>
+            <h3>Cap. 1 — «Nessuno spenga niente!»</h3>
+            <p>Due sedie, tanto caffè e un conto alla rovescia riflesso negli occhi di Marco.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- I Personaggi -->
+  <section class="section section-alt" id="personaggi">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow mono">IL CAST</span>
+        <h2 class="section-title">I volti di Ampera Energia</h2>
+        <p class="section-subtitle">Sette protagonisti tra ingegneri, manager, investigatori e famiglie.</p>
+      </div>
+
+      <div class="characters-grid" id="charactersGrid">
+        <!-- Popolato via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- I Temi Tecnici -->
+  <section class="section" id="temi">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow mono">CYBERSECURITY REALISTICA</span>
+        <h2 class="section-title">Cosa racconta il libro sotto la superficie</h2>
+        <p class="section-subtitle">Concetti reali spiegati con metafore chiare, dentro un’indagine ad alta tensione.</p>
+      </div>
+
+      <div class="themes-grid">
+        <div class="theme-card">
+          <span class="theme-tag mono">IT vs OT</span>
+          <h3>Disponibilità e Safety</h3>
+          <p>Nel mondo industriale non puoi semplicemente spegnere e riformattare: dietro ogni server ci sono relè, valvole, turbine e vite umane.</p>
+        </div>
+        <div class="theme-card">
+          <span class="theme-tag mono">LOG &amp; OSINT</span>
+          <h3>Testimoni silenziosi</h3>
+          <p>I log centralizzati raccontano chi è entrato e quando. Shodan e LinkedIn mostrano quanto spesso le porte restano aperte per mesi.</p>
+        </div>
+        <div class="theme-card">
+          <span class="theme-tag mono">HARDWARE</span>
+          <h3>JTAG, UART e Secure Boot</h3>
+          <p>Quando l’indagine scende sul bancone di laboratorio, emergono porte di debug dimenticate, credenziali hardcoded e radici di fiducia.</p>
+        </div>
+        <div class="theme-card">
+          <span class="theme-tag mono">SBOM &amp; CRA</span>
+          <h3>La lista degli ingredienti</h3>
+          <p>La <em>Software Bill of Materials</em> e il Cyber Resilience Act europeo: la differenza tra sapere cosa c’è dentro un dispositivo e sperare.</p>
+        </div>
+        <div class="theme-card">
+          <span class="theme-tag mono">CVSS v4.0</span>
+          <h3>Il numero che inganna</h3>
+          <p>Una serratura difettosa su un ripostiglio non è la stessa cosa di quella stessa serratura sulla gabbia di una tigre.</p>
+        </div>
+        <div class="theme-card">
+          <span class="theme-tag mono">IEC 62443</span>
+          <h3>Zone e condotti</h3>
+          <p>Come compartimenti stagni in un sottomarino: isolare i sistemi critici, proteggere i backup e verificare sempre ciò che si presume al sicuro.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Resta aggiornato -->
+  <section class="section cta-section" id="acquista">
+    <div class="container">
+      <div class="cta-box">
+        <span class="section-eyebrow mono">PROSSIMA USCITA · EDIZIONE COMPLETA</span>
+        <h2 class="section-title">Vuoi leggere tutte le 50 tavole?</h2>
+        <p class="cta-desc">
+          Lascia il tuo indirizzo email per ricevere aggiornamenti sull’uscita della graphic novel <strong>Zero Day al Livello Zero</strong> di Mauro Tedesco e scoprire in anteprima le nuove tavole.
+        </p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="emailInput" placeholder="La tua email (es. nome@esempio.it)" required aria-label="Indirizzo email" />
+          <button type="submit" class="btn btn-primary">Avvisami all’uscita</button>
+        </form>
+        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <p class="footer-brand">Zero Day al Livello Zero</p>
+        <p class="footer-sub">Un’opera di <strong>Mauro Tedesco</strong> · «Safety requires Security.»</p>
+      </div>
+      <div class="footer-links">
+        <a href="#storia">La Storia</a>
+        <a href="#anteprima">Tavole</a>
+        <a href="#personaggi">Personaggi</a>
+        <a href="#temi">Temi</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox per le tavole -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Visualizzatore tavola">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Chiudi anteprima">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Tavola precedente">&#10094;</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Tavola successiva">&#10095;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

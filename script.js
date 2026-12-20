@@ -103,6 +103,12 @@ const characters = [
     role: "Amministratore Delegato",
     img: "Personaggio Ingegner Craveri.jpeg",
     bio: "Alla guida di Ampera Energia, stretto tra costi, scadenze e responsabilità. Di fronte al rapporto finale di Marco dovrà decidere da che parte stare."
+  },
+  {
+    name: "Studentessa in prima fila",
+    role: "Allieva del corso · Epilogo",
+    img: "Personaggio Studentessa in prima fila.jpeg",
+    bio: "Alza la mano in una nuova aula all’EUR e pone la domanda che accende l’epilogo: «Ingegnere, ma non è tutta teoria? Chi vuole entrare entra comunque.»"
   }
 ];
 
